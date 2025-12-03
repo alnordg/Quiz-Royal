@@ -1,0 +1,152 @@
+/* The overlay with a transparent blur effect */
+.refresh-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); 
+    backdrop-filter: blur(2px); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; 
+  }
+  
+  /* The box in the center */
+  .refresh-message-box {
+    padding: 20px;
+    max-width: 600px;
+    width: 100%;
+    background: linear-gradient(135deg, #10204a, #8f1c1c, #e68a00); 
+    background-size: 400% 400%; 
+    animation: gradientBackground 15s ease infinite; 
+    border: 2px solid rgba(255, 215, 0, 0.8); 
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(255, 215, 0, 0.5), 0 0 10px rgba(255, 215, 0, 0.8); 
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+    color: #ffffff; 
+    font-family: 'Neon Tubes', sans-serif; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+  }
+   
+.refresh-button-container {
+    display: flex;
+    justify-content: space-between;  
+    gap: 1rem;  
+}
+
+.refresh-resume-btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 1.2rem;
+    font-weight: bold; 
+    color: green;
+    background: linear-gradient(135deg, #10204a, #8f1c1c, #e68a00); 
+    background-size: 400% 400%; 
+    animation: gradientBackground 15s ease infinite; 
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: box-shadow 0.3s ease, transform 0.3s ease, color 0.3s ease; 
+    box-shadow: 0 4px 6px rgba(77, 199, 29, 0.7), 0 0 15px rgba(77, 199, 29, 0.5); 
+    font-family: 'Neon Tubes', sans-serif; 
+    margin-right: 10px;
+}
+
+/* Hover Effect */
+.refresh-resume-btn:hover {
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d); 
+    background-size: 400% 400%; 
+    animation: gradientBackground 15s ease infinite; 
+    transform: scale(1.05); 
+    box-shadow: 
+    0 0 10px rgba(77, 199, 29, 1), 
+    0 0 15px rgba(77, 199, 29, 1), 
+    0 0 25px rgba(77, 199, 29, 1.2), 
+    0 0 35px rgba(77, 199, 29, 1.3); 
+    text-shadow: 
+    0 0 10px rgba(77, 199, 29, 1), 
+    0 0 15px rgba(77, 199, 29, 1), 
+    0 0 25px rgba(77, 199, 29, 1.2), 
+    0 0 35px rgba(77, 199, 29, 1.3); 
+    color: #4dc71d;
+}
+
+/* Active Effect (clicked) */
+.refresh-resume-btn:active {
+    transform: scale(0.98); 
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d); 
+    background-size: 400% 400%; 
+    animation: gradientBackground 15s ease infinite; 
+    box-shadow: 
+    0 0 10px rgba(77, 199, 29, 1), 
+    0 0 15px rgba(77, 199, 29, 1), 
+    0 0 25px rgba(77, 199, 29, 1.2), 
+    0 0 35px rgba(77, 199, 29, 1.3); 
+    text-shadow: 
+    0 0 10px rgba(77, 199, 29, 1), 
+    0 0 15px rgba(77, 199, 29, 1), 
+    0 0 25px rgba(77, 199, 29, 1.2), 
+    0 0 35px rgba(77, 199, 29, 1.3); 
+    color: #4dc71d;
+}
+
+.refresh-quit-btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 1.2rem;
+    font-weight: bold; 
+    color: darkred;  
+    background: linear-gradient(135deg, #10204a, #8f1c1c, #e68a00); 
+    background-size: 400% 400%; 
+    animation: gradientBackground 15s ease infinite; 
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: box-shadow 0.3s ease, transform 0.3s ease, color 0.3s ease; 
+    box-shadow: 0 4px 6px rgba(255, 0, 0, 0.7), 0 0 15px rgba(255, 0, 0, 0.5);  
+    font-family: 'Neon Tubes', sans-serif;
+    margin-left: 10px;
+}
+
+/* Hover Effect */
+.refresh-quit-btn:hover {
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d); 
+    background-size: 400% 400%; 
+    animation: gradientBackground 15s ease infinite; 
+    transform: scale(1.05); 
+    box-shadow: 
+    0 0 10px rgba(255, 0, 0, 1),  
+    0 0 15px rgba(255, 0, 0, 1),  
+    0 0 25px rgba(255, 0, 0, 1.2), 
+    0 0 35px rgba(255, 0, 0, 1.3);  
+    text-shadow: 
+    0 0 10px rgba(255, 0, 0, 1),  
+    0 0 15px rgba(255, 0, 0, 1),  
+    0 0 25px rgba(255, 0, 0, 1.2), 
+    0 0 35px rgba(255, 0, 0, 1.3);  
+    color: #ff4d4d;  
+}
+
+/* Active Effect (clicked) */
+.refresh-quit-btn:active {
+    transform: scale(0.98); 
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d); 
+    background-size: 400% 400%; 
+    animation: gradientBackground 15s ease infinite; 
+    box-shadow: 
+    0 0 10px rgba(255, 0, 0, 1),  
+    0 0 15px rgba(255, 0, 0, 1),  
+    0 0 25px rgba(255, 0, 0, 1.2), 
+    0 0 35px rgba(255, 0, 0, 1.3);  
+    text-shadow: 
+    0 0 10px rgba(255, 0, 0, 1),  
+    0 0 15px rgba(255, 0, 0, 1),  
+    0 0 25px rgba(255, 0, 0, 1.2), 
+    0 0 35px rgba(255, 0, 0, 1.3);  
+    color: #ff4d4d;  
+}
+
+
+  

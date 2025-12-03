@@ -1,0 +1,7 @@
+public/
+  sounds/
+    project-soundtrack-dh.mp3
+src/
+  model.js
+  quizQuestionsFetch.js
+  reslovePromise.js

@@ -1,0 +1,426 @@
+/* Apply the purple gradient background to the entire page */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+    background-size: 400% 400%;
+    animation: gradientBackground 15s ease infinite;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Container for the final score page */
+.final-score-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    color: white;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Header container styling */
+.header-container {
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    margin-top: 90px;
+}
+
+/* Header styling */
+.header {
+    font-size: 3.5rem;
+    color: #ffffff;
+    margin-bottom: 2rem;
+    text-shadow: 
+        0 0 5px rgba(255, 215, 0, 0.8),
+        0 0 10px rgba(255, 215, 0, 0.9),
+        0 0 20px rgba(255, 215, 0, 1);
+    font-family: 'Neon Tubes', sans-serif;
+}
+
+/* Header styling */
+.h2-final {
+    color: #ffffff;
+    font-family: 'Neon Tubes', sans-serif;
+}
+
+/* Header styling */
+.h2-final-glow {
+    color: #ffffff;
+    text-shadow: 
+        0 0 5px rgba(255, 215, 0, 0.8),
+        0 0 10px rgba(255, 153, 0, 0.9),
+        0 0 20px rgba(255, 215, 0, 1);
+    font-family: 'Neon Tubes', sans-serif;
+}
+
+/* Header styling */
+.h2 {
+    color: #ffffff;
+    text-shadow: 
+        0 0 5px rgba(255, 215, 0, 0.8),
+        0 0 10px rgba(255, 215, 0, 0.9),
+        0 0 20px rgba(255, 215, 0, 1);
+    font-family: 'Neon Tubes', sans-serif;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+
+
+.h3 {
+    font-size: 0.5rem;
+    text-shadow:
+        0 0 5px rgba(255, 215, 0, 0.8),
+        0 0 10px rgba(255, 215, 0, 0.9),
+        0 0 20px rgba(255, 215, 0, 1);
+    font-family: 'Neon Tubes', sans-serif;
+}
+
+.h31 {
+    font-size: 0.5rem;
+    text-shadow:
+        0 0 5px rgba(255, 215, 0, 0.8),
+        0 0 10px rgba(255, 215, 0, 0.9),
+        0 0 20px rgba(255, 215, 0, 1);
+    font-family: 'Neon Tubes', sans-serif;
+    display: grid;
+    grid-template-columns: 5% 45% 10% 30% 10%;
+}
+
+/* Container to hold both content blocks */
+.container {
+    display: flex;
+    gap: 1.5rem;
+    transform: scale(1.4);
+    margin-top: 290px;
+}
+
+/* Content layout */
+.content1 {
+    display: grid;
+    gap: 1.5rem;
+    width: 32rem;
+
+}
+
+.content2 {
+    width: 35rem;
+}
+
+/* Quiz results and leaderboard styling */
+.quiz-results,
+.your-highscores,
+.global-leaderboard {
+    background: linear-gradient(135deg, #10204a, #8f1c1c, #e68a00);
+    background-size: 400% 400%;
+    animation: gradientBackground 15s ease infinite;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    box-shadow: 0 4px 8px rgba(255, 215, 0, 0.5), 0 0 10px rgba(255, 215, 0, 0.8);
+}
+
+.quiz-results ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    margin-top: 1rem;
+}
+
+.quiz-results li {
+    background: rgba(91, 46, 140, 0.5);
+    padding: 0.8rem;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3), 
+                0 0 8px rgba(91, 46, 140, 0.6);
+    color: #ffffff;
+    font-weight: bold;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Highlight styling */
+.highlight {
+    background-color: #bebe4b;
+    font-weight: bold;
+    padding: 3 3px;
+    border-radius: 3px;
+    color: #333;
+    box-shadow: 0 0 8px rgba(255, 215, 0, 0.6),
+                0 0 12px rgba(255, 215, 0, 0.4);
+    transition: box-shadow 0.2s ease;
+}
+
+/* Optional: Hover Effect for Highlight */
+.highlight:hover {
+    box-shadow: 0 0 12px rgba(255, 215, 0, 0.8),
+                0 0 16px rgba(255, 215, 0, 0.6);
+    transform: scale(1.03);
+}
+
+.back-to-menu-container {
+    position: fixed;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+    z-index: 1000;
+}
+
+/* Button styling */
+.back-to-menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #6f36af, #b065e8, #8a4db7);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.back-to-menu:hover {
+    background: linear-gradient(135deg, #5a2b8a, #9b50d4, #7a419c);
+    transform: scale(1.05);
+    text-shadow:
+    0 0 5px rgba(255, 215, 0, 0.8),
+    0 0 10px rgba(255, 215, 0, 0.9),
+    0 0 20px rgba(255, 215, 0, 1);
+    box-shadow:
+    0 0 5px rgba(255, 215, 0, 0.8),
+    0 0 10px rgba(255, 215, 0, 0.9),
+    0 0 20px rgba(255, 215, 0, 1);
+}
+
+.back-to-menu:active {
+    transform: scale(0.95);
+}
+
+
+
+/* High Scores Container */
+.your-highscores ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 0.75rem;
+}
+
+/* Style for each row */
+.your-highscores li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.25rem 0.55rem;
+    margin: 0.25rem 0;
+    background: #5b2e8c;
+    border-radius: 6px;
+    font-weight: bold;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.global-leaderboard ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 0.75rem;
+    overflow-y: auto;
+    max-height: 140px;
+}
+
+.global-leaderboard li {
+    padding: 0.25rem 0.55rem;
+    margin: 0.25rem 0;
+    display: grid;
+    grid-template-columns: 5% 45% 10% 30% 10%;
+    justify-content: space-between;
+    align-items: center;
+
+    /* Crystal-like background using gradients */
+    background: transparent;
+    width: 98.5%;
+    font-weight: bold;
+    box-sizing: border-box;
+    margin-bottom: 0.5px;
+}
+
+.global-leaderboard1 ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 0.75rem;
+    overflow-y: auto;
+    max-height: 140px;
+}
+
+.global-leaderboard1 li {
+    padding: 0.25rem 0.55rem;
+    margin: 0.25rem 0;
+    display: grid;
+    grid-template-columns: 5% 45% 10% 30% 10%;
+    justify-content: space-between;
+    align-items: center;
+
+    /* Crystal-like background using gradients */
+    background: linear-gradient(135deg, 
+        rgba(255, 255, 255, 0.4), 
+        rgba(91, 46, 140, 0.9) 40%, 
+        rgba(70, 34, 110, 0.8));
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    /* Rounded edges */
+    border-radius: 6px;
+
+    /* Crystal-like box shadow for depth */
+    box-shadow:
+        0 1px 2px rgba(0, 0, 0, 0.2),
+        0 4px 6px rgba(0, 0, 0, 0.1),
+        inset 0 0 8px rgba(255, 255, 255, 0.3);
+    width: 100%;
+    font-weight: bold;
+    box-sizing: border-box;
+}
+
+.global-leaderboard1 ul::-webkit-scrollbar {
+    width: 8px; /* Scrollbar width */
+}
+
+.global-leaderboard1 ul::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.3); /* Scrollbar thumb color */
+    border-radius: 10px; /* Round corners for the thumb */
+}
+
+.global-leaderboard1 ul::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.1); /* Track color */
+}
+
+.first {
+    color: gold;
+}
+
+.second {
+    color: silver;
+}
+
+.third {
+    color: #cd7f32;
+}
+
+.rank-position {
+    padding-left: 5px;
+}
+
+.difficulty-position {
+    padding-left: 137px;
+}
+
+.answers-position {
+    padding-left: 142px;
+}
+
+.score-position {
+    padding-left: 142px;
+}
+
+.username-position {
+    padding-left: 95px;
+}
+
+.difficulty-position1 {
+    padding-left: 106px;
+}
+
+.answers-position1 {
+    padding-left: 82px;
+}
+
+.score-position1 {
+    padding-left: 85px;
+}
+
+.easy-difficulty {
+    color: green; /* For easy difficulty */
+}
+
+.medium-difficulty {
+    color: orange; /* For medium difficulty */
+}
+
+.hard-difficulty {
+    color: red; /* For hard difficulty */
+}
+
+.result-options {
+    text-shadow:
+    0 0 5px rgba(255, 215, 0, 0.8);
+}
+
+.scoreboard-position {
+    align-items: left;
+    text-align: left;
+}
+
+.scoreboard-position1 {
+    align-items: center;
+    text-align: center;
+}
+
+.scoreboard-position2 {
+    align-items: center;
+    text-align: center;
+}
+
+.scoreboard-position3 {
+    align-items: center;
+    text-align: center;
+}
+
+.scoreboard-position4 {
+    align-items: right;
+    text-align: right;
+}
+
+.h2-margin {
+    margin-top: 0;
+    margin-bottom: 1px;
+}
+
+.h2-type {
+    color: #ffffff;
+    text-shadow: 
+        0 0 5px rgba(255, 215, 0, 0.8),
+        0 0 10px rgba(255, 153, 0, 0.9),
+        0 0 20px rgba(255, 215, 0, 1);
+    font-family: 'Neon Tubes', sans-serif;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+
+@media screen and (min-width: 1000px) and (max-width: 1680px) {
+    .header-container {
+        scale: 60%;
+        margin-top: 35px;
+        right: -32rem;
+    }
+
+    .back-to-menu-container {
+        scale: 75%;
+        right: -3px;
+    }
+
+    .container {
+        scale: 60%;
+        margin-top: 70px;
+    }
+}

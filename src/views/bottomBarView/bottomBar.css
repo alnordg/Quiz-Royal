@@ -1,0 +1,35 @@
+/* Bottom Bar */
+.bottom-bar {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: rgba(26, 42, 108, 0.85); 
+    background: linear-gradient(
+        135deg,
+        rgba(26, 42, 108, 0.85),
+        rgba(178, 31, 31, 0.85),
+        rgba(253, 187, 45, 0.85)
+    );
+    background-size: 400% 400%;
+    animation: gradientBackground 15s ease infinite;
+    color: white;
+    text-align: center;
+    padding: 0.75rem 1rem;
+    box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.about-us {
+    margin: 0;
+    font-size: 1rem;
+    font-style: italic;
+}
+
+@media screen and (min-width: 1000px) and (max-width: 1680px) {
+    .bottom-bar {
+        height: 15px;
+    }
+
+    .about-us {
+        scale: 80%;
+    }
+}
